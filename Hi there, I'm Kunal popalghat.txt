@@ -1,0 +1,24 @@
+Hi there, I'm Kunal popalghat
+
+I am a Computer Science student and an aspiring Python Full Stack Developer from India.
+
+I am currently learning Python Full Stack Development, including HTML, CSS, JavaScript, Python, Django, SQL, Git, and GitHub.
+
+I enjoy building web applications and continuously improving my programming and problem-solving skills.
+
+My goal is to become a skilled Software Developer and secure a high-paying job by building real-world projects and gaining practical experience.
+
+I believe in continuous learning and improving myself every day.
+
+Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git & GitHub
+
+Connect with me
+
+Thank you for visiting my profile! 
